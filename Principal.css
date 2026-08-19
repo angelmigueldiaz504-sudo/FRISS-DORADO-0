@@ -1,0 +1,253 @@
+/* ========================= */
+/* ESTILOS GENERALES */
+/* ========================= */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+}
+
+body{
+    background-color: #121212;
+    color: white;
+}
+
+/* ========================= */
+/* HEADER */
+/* ========================= */
+
+header{
+    width: 100%;
+    height: 90px;
+
+    background: #FF8C00;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 0 70px;
+
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.25);
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* ========================= */
+/* LOGO */
+/* ========================= */
+
+.logo img{
+    width: 230px;
+    height: auto;
+}
+/* ========================= */
+/* NUESTRA HISTORIA */
+/* ========================= */
+
+.historia{
+    max-width: 1000px;
+    margin: 70px auto;
+    padding: 40px;
+
+    background: #1B1B1B;
+
+    border-radius: 20px;
+
+    box-shadow: 0 8px 20px rgba(0,0,0,.3);
+}
+
+.historia h1{
+    text-align: center;
+    color: #FF8C00;
+    font-size: 42px;
+    margin-bottom: 30px;
+}
+
+.historia p{
+    color: white;
+    font-size: 18px;
+    line-height: 1.8;
+    text-align: justify;
+    margin-bottom: 20px;
+}
+
+.historia strong{
+    color: #FF8C00;
+}
+
+/* ========================= */
+/* MENÚ */
+/* ========================= */
+
+nav ul{
+    display: flex;
+    list-style: none;
+    gap: 45px;
+}
+
+nav ul li{
+    position: relative;
+}
+
+nav a{
+    text-decoration: none;
+    color: #121212; /* Negro */
+    font-size: 17px;
+    font-weight: 600;
+    transition: .3s;
+}
+
+nav a:hover{
+    color: black;
+}
+
+/* ========================= */
+/* SUBMENÚ */
+/* ========================= */
+
+.submenu{
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+
+    min-width: 220px;
+
+    background: #1b1b1b;
+    border-radius: 10px;
+
+    list-style: none;
+
+    box-shadow: 0 8px 20px rgba(0,0,0,.3);
+
+    z-index: 1000;
+}
+
+.submenu li{
+    width: 100%;
+}
+
+.submenu a{
+    display: block;
+    padding: 14px 18px;
+    color: white;
+}
+
+.submenu a:hover{
+    background: #FF8C00;
+    color: #1B1B1B;
+}
+
+.dropdown:hover .submenu{
+    display: block;
+}
+
+/* ========================= */
+/* FLECHA */
+/* ========================= */
+
+.fa-chevron-down{
+    margin-left: 6px;
+    font-size: 12px;
+    transition: transform .3s;
+}
+
+.dropdown:hover .fa-chevron-down{
+    transform: rotate(180deg);
+}
+
+/* ========================= */
+/* EFECTOS */
+/* ========================= */
+
+nav a,
+.submenu,
+.logo img{
+    transition: .3s ease;
+}
+
+.logo img:hover{
+    transform: scale(1.05);
+}
+
+/* ========================= */
+/* BOTONES FLOTANTES */
+/* ========================= */
+
+.redes-flotantes{
+
+    position: fixed;
+
+    right: 25px;
+    bottom: 25px;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 15px;
+
+    z-index: 9999;
+
+}
+
+.redes-flotantes a{
+
+    width: 60px;
+    height: 60px;
+
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-decoration: none;
+
+    font-size: 30px;
+
+    color: white;
+
+    box-shadow: 0 6px 18px rgba(0,0,0,.35);
+
+    transition: .3s;
+
+}
+
+.redes-flotantes a:hover{
+
+    transform: scale(1.12);
+
+}
+
+.instagram{
+
+    background: linear-gradient(
+        45deg,
+        #405DE6,
+        #5851DB,
+        #833AB4,
+        #C13584,
+        #E1306C,
+        #FD1D1D,
+        #FCAF45,
+        #FFDC80
+    );
+
+}
+
+.whatsapp{
+
+    background: #25D366;
+
+}
+
+.facebook{
+
+    background: #0b50b8;
+
+}
